@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "name": "Express Basics",
+    "description": "Learn routing, middleware, and JSON APIs.",
+    "target_date": "2026-08-30",
+    "status": "In Progress",
+    "created_at": "2026-06-21T18:02:53.480Z"
+  }
+]
